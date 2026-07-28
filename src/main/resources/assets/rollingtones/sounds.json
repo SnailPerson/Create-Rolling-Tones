@@ -1,0 +1,80 @@
+{
+  "wheel.roll.clay": {
+    "sounds": [
+      {"name": "snassets:groundsound/ground_clay0"},
+      {"name": "snassets:groundsound/ground_clay1"},
+      {"name": "snassets:groundsound/ground_clay2"}
+    ]
+  },
+  "wheel.roll.dirt": {
+    "sounds": [
+      {"name": "snassets:groundsound/ground_dirt0"},
+      {"name": "snassets:groundsound/ground_dirt1"},
+      {"name": "snassets:groundsound/ground_dirt3"},
+      {"name": "snassets:groundsound/ground_dirt4"}
+    ]
+  },
+  "wheel.roll.dirtlike": {
+    "sounds": [
+      {"name": "snassets:groundsound/ground_dirtlike"},
+      {"name": "snassets:groundsound/ground_dirtlike1"},
+      {"name": "snassets:groundsound/ground_dirtlike3"}
+    ]
+  },
+  "wheel.roll.grass": {
+    "sounds": [
+      {"name": "snassets:groundsound/ground_grass0"},
+      {"name": "snassets:groundsound/ground_grass1"},
+      {"name": "snassets:groundsound/ground_grass2"},
+      {"name": "snassets:groundsound/ground_grass3"}
+    ]
+  },
+  "wheel.roll.gravel": {
+    "sounds": [{"name": "snassets:groundsound/ground_gravel"}]
+  },
+  "wheel.roll.leaves": {
+    "sounds": [{"name": "snassets:groundsound/ground_leaves"}]
+  },
+  "wheel.roll.metal": {
+    "sounds": [{"name": "snassets:groundsound/ground_metal"}]
+  },
+  "wheel.roll.snow": {
+    "sounds": [{"name": "snassets:groundsound/ground_snow"}]
+  },
+  "wheel.roll.sand": {
+    "sounds": [{"name": "snassets:groundsound/ground_sand"}]
+  },
+  "wheel.roll.ice": {
+    "sounds": [{"name": "snassets:groundsound/ground_ice"}]
+  },
+  "wheel.roll.water": {
+    "sounds": [{"name": "snassets:groundsound/ground_water"}]
+  },
+  "wheel.skid.clay": {
+    "sounds": [{"name": "snassets:groundsound/groundskid_clay"}]
+  },
+  "wheel.skid.dirt": {
+    "sounds": [
+      {"name": "snassets:groundsound/groundskid_dirt"},
+      {"name": "snassets:groundsound/groundskid_dirt2"}
+    ]
+  },
+  "wheel.skid.grass": {
+    "sounds": [{"name": "snassets:groundsound/groundskid_grass"}]
+  },
+  "wheel.skid.gravel": {
+    "sounds": [{"name": "snassets:groundsound/groundskid_gravel"}]
+  },
+  "wheel.skid.ice": {
+    "sounds": [{"name": "snassets:groundsound/groundskid_ice"}]
+  },
+  "wheel.skid.snow": {
+    "sounds": [{"name": "snassets:groundsound/groundskid_snow"}]
+  },
+  "wheel.skid.stone": {
+    "sounds": [{"name": "snassets:groundsound/groundskid_stone"}]
+  },
+  "wheel.skid.undefined": {
+    "sounds": [{"name": "snassets:groundsound/groundskid_undefined"}]
+  }
+}

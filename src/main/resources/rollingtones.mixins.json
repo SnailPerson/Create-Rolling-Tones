@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.mrmulle.rollingtones.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "TerrainCastResultAccessor",
+    "WheelMountBlockEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

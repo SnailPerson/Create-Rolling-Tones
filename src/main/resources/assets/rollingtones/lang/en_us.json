@@ -1,0 +1,6 @@
+{
+  "rollingtones.command.reload.success": "Rolling Tones tuning reloaded from %s",
+  "rollingtones.command.reload.failed": "Rolling Tones kept the previous tuning: %s",
+  "rollingtones.command.status": "Rolling Tones: %s wheel sound controller(s), tuning %s",
+  "rollingtones.command.open_config": "Rolling Tones config folder: %s"
+}
